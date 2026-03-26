@@ -1,0 +1,140 @@
+@import url('https://fonts.googleapis.com/css?family=Nunito+Sans:200,200i,400,400i,600,600i,700,700i');
+html{background-color:#efefef;}
+body.document-editor {
+  width: 19cm;
+  min-height: 21cm!important;
+  padding: 2cm 1cm 1cm;
+  margin: 0 auto;
+  border: 1px #D3D3D3 solid;
+  border-radius: 5px;
+  background: white;
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+  margin-top: 30px;
+  margin-bottom: 30px;
+  font-size: 16px;
+  /*  line-height: 24px;*/
+  font-family: "Malgun Gothic","Nanum Gothic", Verdana, Helvetica, sans-serif;
+}
+body.document-editor-landscape {
+  width:297mm;
+  height:209mm;
+}
+
+
+body.document-editor td, body.document-editor th {
+  font-size: 1em;
+}
+
+body.document-editor h1 {
+  margin-bottom:1cm;
+}
+
+/* body.document-editor table {
+    margin-top:0.5cm;
+    margin-bottom:0.5cm;
+}
+
+body.document-editor table td {
+    border-right: 1px solid #d0d0d0;
+    border-bottom: 1px solid #d0d0d0;
+}
+
+body.document-editor table td:first-of-type {
+    border-left: 1px solid #d0d0d0;
+}
+
+body.document-editor table tr:first-of-type td {
+    border-top: 1px solid #d0d0d0;
+}
+
+body.document-editor table thead th {
+    border-top: 1px solid #d0d0d0;
+    border-right: 1px solid #d0d0d0;
+}
+
+body.document-editor table thead th:first-of-type {
+    border-left: 1px solid #d0d0d0;
+}
+*/
+.ediTable {width:100%; height:100%;border-collapse:collapse; border:2px solid #000000!important;    margin-top:0.5cm;}
+.ediTable th, .ediTable td{padding:3px;border:1px solid #000000!important;font-size:13px!important;}
+.ediTableBody {padding:20px!important;}
+.tc{text-align:center;}
+.tr{text-align:right;}
+.tl{text-align:left;}
+.clsSignRoomParent{	border:1px solid;}
+.clsSignRoom{	border:1px solid;}
+.signRoomWrap{padding:0!important;margin:0!important;height:60px;}
+.tblSign {width:100%;height:100%;border-collapse:collapse;border:0px;padding:0!important;margin:0!important;line-height:100%;}
+.tblSign td{text-align:center;border:1px solid;font-size:11px!important;padding:0px;margin:0px;}
+.tblSignTd3 td{width:33.33333%;}
+.tblSignTd4 td{width:25%}
+.tblSignTd5 td{width:20%;}
+.tblSignTd6 td{width:16.666666%;}
+.tblSign tr:first-child td{border-top:0px!important;height:20px;}
+.tblSign tr:last-child td{border-bottom:0px!important;height:20px;}
+.tblSign tr td:first-child{border-left:0px!important;}
+.tblSign tr td:last-child{border-right:0px!important;}
+.divSignImg {background-size: 93%;background-position:center;background-repeat: no-repeat;height: 63px;}
+.tblSign ul{list-style: none;font-size:8px;padding:2px;width:100%;margin:0px;}
+.tblSign ul li{border:1px;line-height: 100%;}
+.tblSign ul li:first-child{height:20px;}
+.tblSign ul li:first-child span{display:inline-block;padding-top:6px;}
+
+.tblSign dl{margin:0;padding:0;}
+.tblSign td dl dd{margin:0;padding:0;}
+
+.tblBase{width:100%;border-collapse:collapse;border:1px solid #000000!important;}
+
+/*공문영역*/
+.gongMunWrap{color:#000;}
+.gongMunTable{	width:100%;padding:10px; border-collapse:collapse;}
+.gongMunTable th,.gongMunTable td{padding:3px;}
+.gongMunTable th{width:60px;}
+.gongMunTitle div:first-child{font-size:10pt;margin-top:14px;}
+.gongMunTitle div:nth-child(2){font-size:17pt;}
+.gongMunHeaderLogo{width:100%;display:inline-block;border:0px solid;}
+.gongMunHeaderTitle{width:100%;    border-collapse: collapse;}
+.gongMunHeaderTitle th, .gongMunHeaderTitle td{padding-left:3px;}
+.gongMunFooterLogo{text-align: center;height:60px;margin-top:60px;}
+.gongMunFooterLogo div:first-child{position:relative;z-index:20;font-size:20px;}
+.gongMunFooterLogo div:last-child{position:relative;left:160px;top:-70px;z-index:10;}
+.gongMunBody{width:100%; border-collapse:collapse; border:0px;min-height:400px;margin:20px 0px;font-size:16px;}
+
+.gmSignRoomWrap{width:100%;border:0px;border-collapse:collapse;}
+.gmSignRoom{width:20%;border:0px;border-collapse:collapse;float:left;}
+.gmSignRoom td{text-align:center;}
+.gmSignRoom td:first-child{width:40px;}
+.imgSignSmall{width:40px;height:20px;}
+.imgSignNormal{width:60px;height:30px;}
+
+.tblNone{padding:0; margin:0;border-collapse:collapse;}
+.tblNone td{padding:0; margin:0;border:0px!important;}
+.tblP{padding:3px; margin:0;}
+.tblBase{width:100%;border-collapse:collapse;border:1px solid #999!important;}
+.tblBase th, .tblBase td{padding:3px;border:1px solid !important;}
+.tblBase th {background-color:#e3e3e3;}
+
+#ediDocHeaderWrap .ediTable{height:100px;}
+#ediDocBodyWrap{min-height:400px;color:#000}
+.grey{background-color:#e3e3e3;}
+.bt0{border-top:0px!important;}
+.bb0{border-bottom:0px!important;}
+
+.fl{float:left!important;}
+.fr{float:right!important;}
+
+.mt0{margin-top:0px!important;}
+.mt10{margin-top:10px!important;}
+.mb10{margin-bottom:10px!important;}
+
+.ft8{font-size:8px!important;}
+.tblft8 td,.tblft8 th{font-size:8px!important;}
+
+.tbl_base{width:100%;}
+.tbl_base td, .tbl_base th{padding:3px;}
+/* .gmSignWrap{border-collapse:collapse;width:100%!important;}
+.gmSignWrap td{border:1px solid #000!important;} */
+
+.ckTbl{width:100%;border:1px solid #000;border-collapse:collapse;}
+.ckTbl td, .ckTbl th{border:1px solid #000;padding:5px;}
